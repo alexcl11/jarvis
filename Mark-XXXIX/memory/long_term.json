@@ -1,0 +1,35 @@
+{
+  "identity": {
+    "name": {
+      "value": "Alex",
+      "updated": "2026-05-23"
+    },
+    "city": {
+      "value": "Madrid",
+      "updated": "2026-05-23"
+    },
+    "master_location": {
+      "value": "Tajamar",
+      "updated": "2026-05-23"
+    },
+    "skills": {
+      "value": "Full Stack, Cloud Architecture, AWS, Azure",
+      "updated": "2026-05-23"
+    }
+  },
+  "preferences": {
+    "internship_interests": {
+      "value": "Full Stack, Cloud Architecture (AWS, Azure), Aerospace (GMV, Airbus, Indra, Trigo)",
+      "updated": "2026-05-23"
+    }
+  },
+  "projects": {
+    "TFG_grado_desarrollo_aplicaciones_web": {
+      "value": "Futuristic customized desktop",
+      "updated": "2026-05-23"
+    }
+  },
+  "relationships": {},
+  "wishes": {},
+  "notes": {}
+}
